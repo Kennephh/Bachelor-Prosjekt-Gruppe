@@ -3,6 +3,7 @@ import { useRef, useState } from "react"
 import MemberCard from "./components/MemberCard"
 import { members, type Member } from "./data/members"
 import ForBusinesses from "./components/ForBusinesses";
+import BachelorGroup from "./components/BachelorGroup";
 
 function App() {
   const [selected, setSelected] = useState<Member | null>(null);
@@ -22,13 +23,8 @@ function App() {
       </header>
 
       <main className="mx-auto flex flex-col max-w-5xl gap-16 px-4 py-12">
-        <section>
-          <h1 className="mb-3 text-4xl font-bold text-stone-900">Mot oss!</h1>
-          <p className="max-w-2xl text-lg text-stone-600">
-            Vi er fire tredjeårsstudenter i frontend- & mobilutvikling ved Høyskolen Kristiania,
-            og søker en bedrift til vårt bachelorprosjekt. 
-          </p>
-        </section>
+
+        <BachelorGroup />
 
         <section>
           <h2 className="mb-6 text-2xl font-bold text-stone-900">Teamet</h2>
@@ -58,7 +54,7 @@ function App() {
         © 2026 Laget med React · Høyskolen Kristiania
       </footer>
 
-      <dialog ref={dialogRef} className="m-auto w-[calc(100%-2rem)] max-w-md rounded-2xl p-6 backdrop:bg-black/50/">
+      <dialog ref={dialogRef} className="m-auto w-[calc(100%-2rem)] max-w-md rounded-2xl p-6 backdrop:bg-black/50">
         {selected && (
           <>
             <h2 className="text-2xl font-bold text-stone-900">{selected.name}</h2>
