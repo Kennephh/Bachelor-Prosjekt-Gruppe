@@ -1,5 +1,8 @@
 
 export default function ForBusinesses() {
+
+    
+
     return (
 
         <section id="bedrifter">

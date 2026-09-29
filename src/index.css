@@ -3,3 +3,39 @@
 html {
     scroll-behavior: smooth;
 }
+
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("/fonts/Barlow_Semi_Condensed/BarlowSemiCondensed-Regular.ttf");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("/fonts/Barlow_Semi_Condensed/BarlowSemiCondensed-SemiBold.ttf");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("/fonts/Barlow_Semi_Condensed/BarlowSemiCondensed-Bold.ttf");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Barlow Semi Condensed", sans-serif;
+}
+
+dialog[open] {
+    animation: modal-in 0.3s ease-in-out
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
