@@ -75,7 +75,7 @@ function App() {
               ))}
             </ul>
 
-            {selected.linkedin && <a href={selected.linkedin} className="mr-4 text-indigo-700 underline">LinkedId</a>}
+            {selected.linkedin && <a href={selected.linkedin} className="mr-4 text-indigo-700 underline">LinkedIn</a>}
             {selected.github && <a href={selected.github} className="text-indigo-700 underline">GitHub</a>}
 
             <form method="dialog" className="mt-6">
