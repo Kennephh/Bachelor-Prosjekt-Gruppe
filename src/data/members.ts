@@ -41,7 +41,7 @@ export const members: Member[] = [
         id: 'kenneth',
         name: "Kenneth",
         bio: "Jeg er veldig interessert i backend, men kan fullstack!",
-        image: "",
+        image: "/images/kenneth.jpeg",
         skills: ["Java", "React", "Typescript", ],
         linkedin: "",
         github: ""
