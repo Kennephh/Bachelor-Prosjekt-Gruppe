@@ -4,6 +4,7 @@ import MemberCard from "./components/MemberCard"
 import { members, type Member } from "./data/members"
 import ForBusinesses from "./components/ForBusinesses";
 import BachelorGroup from "./components/BachelorGroup";
+import MemberModal from "./components/MemberModal";
 
 function App() {
   const [selected, setSelected] = useState<Member | null>(null);
@@ -50,29 +51,7 @@ function App() {
         © 2026 Laget med React · Høyskolen Kristiania
       </footer>
 
-      <dialog ref={dialogRef} className="m-auto w-[calc(100%-2rem)] max-w-md rounded-2xl p-6 backdrop:bg-black/50">
-        {selected && (
-          <>
-            <h2 className="text-2xl font-bold text-stone-900">{selected.name}</h2>
-            <p className="mb-4 text-stone-600">{selected.bio}</p>
-
-            <ul className="mb-4 flex flex-wrap gap-2">
-              {selected.skills.map((skill) => (
-                <li key={skill} className="rounded-full bg-stone-100 px-3 py-1 text-sm">
-                  {skill}
-                </li>
-              ))}
-            </ul>
-
-            {selected.linkedin && <a href={selected.linkedin} className="mr-4 text-indigo-700 underline">LinkedIn</a>}
-            {selected.github && <a href={selected.github} className="text-indigo-700 underline">GitHub</a>}
-
-            <form method="dialog" className="mt-6">
-              <button className="rounded-full bg-stone-900 px-5 py-2 font-semibold text-white">Lukk</button>
-            </form>
-          </>
-        )}
-      </dialog>
+      <MemberModal member={selected} ref={dialogRef} />
 
     </div>
 

@@ -22,9 +22,9 @@ export const members: Member[] = [
     {
         id: 'michelle',
         name: "Michelle",
-        bio: "Fra: OL-byen - Lillehammer, Norway. Michelle brenner for å lage brukervennlige løsninger som både fungerer godt og ser bra ut. Hun er kreativ, ekstremt nøye og gir seg ikke (!) før detaljene sitter. Hun liker å forstå hele løsningen, fra det brukeren ser til det som skjer bak. Ved siden av studiene er hun veileder i emnet Kreativt webprosjekt, hvor hun hjelper førsteårsstudenter med HTML og CSS. Hun har mange års erfaring med veiledning og kundekontakt, noe som har gjort henne til en trygg og omsorgsfull teamspiller med et sterkt fokus på brukerens behov. På fritiden er hun glad i natur, yoga og interiør, og er et ordensmenneske som elsker å organisere ting.",
+        bio: "Fra: OL-byen - Lillehammer, Norge. Michelle brenner for å lage brukervennlige løsninger som både fungerer godt og ser bra ut. Hun er kreativ, ekstremt nøye og gir seg ikke (!) før detaljene sitter. Hun liker å forstå hele løsningen, fra det brukeren ser til det som skjer bak. Ved siden av studiene er hun veileder i emnet Kreativt webprosjekt, hvor hun hjelper førsteårsstudenter med HTML og CSS. Hun har mange års erfaring med veiledning og kundekontakt, noe som har gjort henne til en trygg og omsorgsfull teamspiller med et sterkt fokus på brukerens behov. På fritiden er hun glad i natur, yoga og interiør, og er et ordensmenneske som elsker å organisere ting.",
         image: "/images/michelle.jpg",
-        skills: ["Java", "React", "Typescript", ],
+        skills: ["React", "TypeScript", "JavaScript", ".NET/C#", "Swift", "Python", "React Native", "C (Linux)", "HTML", "CSS"],
         linkedin: "",
         github: ""
     },
@@ -40,9 +40,9 @@ export const members: Member[] = [
     {
         id: 'kenneth',
         name: "Kenneth",
-        bio: "Jeg er veldig interessert i backend, men kan fullstack!",
+        bio: "Fra: Drammen, Norge. Kenneth ",
         image: "/images/kenneth.jpeg",
-        skills: ["Java", "React", "Typescript", ],
+        skills: ["Java", "React", "Typescript", "Swift", "React Native", "JavaScript", ".NET/C#"],
         linkedin: "https://www.linkedin.com/in/kenneth-fossheim-887952165/",
         github: "https://github.com/Kennephh"
     },
