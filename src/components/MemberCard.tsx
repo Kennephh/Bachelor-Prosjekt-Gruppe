@@ -18,7 +18,7 @@ export default function MemberCard({member, onClick}: MemberCardProps) {
             src={member.image}
             alt=""
             className="size-24 rounded-full object-cover"/>
-            <span className="flex size-16 items-center justify-center rounded-full bg-indigo-100 text-2xl font-bold text-indigo-700">
+            <span className="text-lg font-semibold text-stone-900 ">
                 {member.name}
             </span>
         </button>

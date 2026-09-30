@@ -16,19 +16,15 @@ function App() {
 
   return (
     
-    <div className="min-h-svh bg-stone-50 text-stone-800">
+    <div className="min-h-svh bg-stone-100 text-stone-800">
 
-      <header className="border-b border-stone-200 bg-white">
-        <p className="mx-auto max-w-5xl px-4 font-bold text-stone-900"></p>
-      </header>
-
-      <main className="mx-auto flex flex-col max-w-5xl gap-16 px-4 py-12">
+      <main className="mx-auto flex flex-col max-w-5xl gap-6 px-4 pb-12">
 
         <BachelorGroup />
 
-        <section>
-          <h2 className="mb-6 text-2xl font-bold text-stone-900">Teamet</h2>
-          <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+        <section className="rounded-3xl border border-stone-200 bg-white p-6 sm:p-10">
+          <h2 className="mb-6 text-3xl font-bold text-stone-900">Teamet</h2>
+          <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
             {members.map((member) => (
               <li key={member.id}>
                 <MemberCard member={member} onClick={() => openModal(member)} />
@@ -39,11 +35,11 @@ function App() {
 
         <ForBusinesses />
 
-        <section>
-          <h2 className="mb-3 text-2xl font-bold text-stone-900">Ta kontakt</h2>
-          <p className="text-stone-900">
-            Send oss en e-post på
-            <a href="mailto:kehe015@student.kristiania.no" className="text-indigo-700 underline">
+        <section className="rounded-3xl bg-indigo-100 p-6 sm:p-10">
+          <h2 className="mb-3 text-3xl font-bold text-indigo-950">Ta kontakt</h2>
+          <p className="text-indigo-950">
+            Send oss en e-post på{''}
+            <a href="mailto:kehe015@student.kristiania.no" className="underline">
               kehe015@student.kristiania.no
             </a>
           </p>
