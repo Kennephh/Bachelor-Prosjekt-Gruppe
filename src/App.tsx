@@ -38,7 +38,7 @@ function App() {
         <section className="rounded-3xl bg-indigo-100 p-6 sm:p-10">
           <h2 className="mb-3 text-3xl font-bold text-indigo-950">Ta kontakt</h2>
           <p className="text-indigo-950">
-            Send oss en e-post på{''}
+            Send oss en e-post på {''}
             <a href="mailto:kehe015@student.kristiania.no" className="underline">
               kehe015@student.kristiania.no
             </a>

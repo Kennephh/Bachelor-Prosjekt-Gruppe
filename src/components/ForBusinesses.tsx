@@ -7,6 +7,9 @@ export default function ForBusinesses() {
                 Som avslutningen på studiet løser vi en reell utfordring som dere har, eller 
                 et digitalt verktøy dere savner.
             </p>
+
+            <h3 className="mb-3 font-bold text-stone-700">Les mer her: </h3>
+            <p><a href="https://www.kristiania.no/bachelorprosjekt"></a></p>
         </section>
 
     )

@@ -13,11 +13,11 @@ export default function MemberCard({member, onClick}: MemberCardProps) {
         <button 
         type="button" 
         onClick={onClick}
-        className="flex w-full flex-col items-center gap-2 rounded-2xl border border-stone-200 bg-white p-5 shadow-sm hover:shadow-md hover:border-stone-300">
+        className="flex w-full flex-col items-center gap-2 rounded-2xl border border-stone-200 bg-white p-5 shadow-md hover:shadow-lg hover:border-stone-400">
             <img
             src={member.image}
             alt=""
-            className="size-24 rounded-full object-cover"/>
+            className="size-30 rounded-full object-cover"/>
             <span className="text-lg font-semibold text-stone-900 ">
                 {member.name}
             </span>
