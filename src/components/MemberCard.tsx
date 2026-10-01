@@ -17,7 +17,7 @@ export default function MemberCard({member, onClick}: MemberCardProps) {
             <img
             src={member.image}
             alt=""
-            className="size-30 rounded-full object-cover"/>
+            className="size-30 rounded-full object-cover object-top"/>
             <span className="text-lg font-semibold text-stone-900 ">
                 {member.name}
             </span>

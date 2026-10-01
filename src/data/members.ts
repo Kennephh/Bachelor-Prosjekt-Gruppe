@@ -15,8 +15,8 @@ export const members: Member[] = [
         name: "Braden",
         bio: "Fra: North Carolina, USA. Braden er drevet av nysgjerrighet og et ønske om å forstå hvordan digitale løsninger er bygget. Han kombinerer teknisk interesse for web og data med kreativ bakgrunn fra medier og kommunikasjon, og har et blikk for både funksjon og opplevelse. Ved siden av studiene utvikler han en egen nettside, og han setter seg raskt inn i nye verktøy og teknologier. Han ønsker å bidra der han kan bygge gode brukeropplevelser og løsninger. På fritiden trives han med styrketrening, Photoshop, Premiere Pro og er en stor filmentusiast og tech-nerd.",
         image: "/images/braden.jpg",
-        skills: ["Java", "React", "Typescript", ],
-        linkedin: "",
+        skills: ["React", "Typescript", "C#", "Swift"],
+        linkedin: "https://www.linkedin.com/in/erikbradenmckenzie/",
         github: ""
     },
     {
@@ -40,7 +40,7 @@ export const members: Member[] = [
     {
         id: 'kenneth',
         name: "Kenneth",
-        bio: "Fra: Drammen, Norge. Kenneth ",
+        bio: "Fra: Drammen, Norge. Kenneth er en nysgjerrig type som liker å sette seg inn i nye problemstillinger. Han motiveres av sammarbeid og smarte løsninger. ",
         image: "/images/kenneth.jpeg",
         skills: ["Java", "React", "Typescript", "Swift", "React Native", "JavaScript", ".NET/C#"],
         linkedin: "https://www.linkedin.com/in/kenneth-fossheim-887952165/",

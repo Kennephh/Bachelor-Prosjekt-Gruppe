@@ -8,8 +8,21 @@ export default function ForBusinesses() {
                 et digitalt verktøy dere savner.
             </p>
 
+            <section>
+                <div className="rounded-3xl grid grid-cols-2 border border-stone-200 p-3">
+
+            </div>
+            </section>
+            
+
+
             <h3 className="mb-3 font-bold text-stone-700">Les mer her: </h3>
-            <p><a href="https://www.kristiania.no/bachelorprosjekt"></a></p>
+            <p>
+                <a className="underline" href="https://www.kristiania.no/bachelorprosjekt">
+                https://www.kristiania.no/bachelorprosjekt
+                </a>
+            </p>
+            
         </section>
 
     )

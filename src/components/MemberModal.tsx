@@ -8,20 +8,25 @@ type MemberModalProp = {
 
 export default function MemberModal({member, ref}: MemberModalProp) {
     return (
-        <dialog ref={ref} className="m-auto w-[calc(100%-2-rem)] max-w-md rounded-3xl p-6 backdrop:bg-black/50">
+        <dialog 
+        ref={ref} 
+        onClick={(e) => {
+            if (e.target === e.currentTarget) e.currentTarget.close()
+        }}
+        className="m-auto w-[calc(100%-2-rem)] max-w-md rounded-3xl backdrop:bg-black/50">
             {member && (
-                <>
+                <div className="p-6">
                     <img
                     src={member.image}
                     alt="" 
-                    className="mb-5 aspect-4/3 w-full rounded-2xl object-fit object-top"/>
+                    className="mb-5 aspect-4/3 h-100 rounded-2xl object-cover object-top"/>
 
                     <h2 className="mb-2 text-3xl font-bold text-stone-900">{member.name}</h2>
                     <p className="mb-4 text-stone-600">{member.bio}</p>
 
                     <ul className="mb-4 flex flex-wrap gap-2">
                         {member.skills.map((skill) => (
-                            <li key={skill} className="rounded-full bg-stone-100 px-3 py-1 text-sm">
+                            <li key={skill} className="rounded-full bg-stone-200 px-3 py-1 text-sm">
                                 {skill}
                             </li>
                         ))}
@@ -31,9 +36,9 @@ export default function MemberModal({member, ref}: MemberModalProp) {
                     {member.github && <a href={member.github} className="mr-4 text-indigo-700 underline">GitHub</a>}
 
                     <form method="dialog" className="mt-6">
-                        <button className="rounded-full bg-stone-900 px-5 py-2 font-semibold text-white">Lukk</button>
+                        <button className="rounded-full bg-stone-900 px-5 py-2 font-semibold text-white cursor-pointer">Lukk</button>
                     </form>
-                </>
+                </div>
             )}
         </dialog>
     )
