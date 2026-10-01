@@ -1,14 +1,11 @@
 import type { Member } from "../data/members";
 
-
 type MemberCardProps = { 
     member: Member;
     onClick: () => void;
 }
 
 export default function MemberCard({member, onClick}: MemberCardProps) {
-
-
     return (
         <button 
         type="button" 
@@ -23,5 +20,4 @@ export default function MemberCard({member, onClick}: MemberCardProps) {
             </span>
         </button>
     )
-
 }

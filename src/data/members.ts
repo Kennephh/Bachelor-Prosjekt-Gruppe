@@ -1,4 +1,3 @@
-
 export type Member = {
     id: string;
     name: string;
@@ -46,5 +45,4 @@ export const members: Member[] = [
         linkedin: "https://www.linkedin.com/in/kenneth-fossheim-887952165/",
         github: "https://github.com/Kennephh"
     },
-
 ]

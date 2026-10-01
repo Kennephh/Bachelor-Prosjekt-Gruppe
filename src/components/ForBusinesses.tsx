@@ -25,8 +25,6 @@ export default function ForBusinesses() {
                     </li>
                 ))}
             </ul>
-            
-
 
             <p className="mt-6 text-stone-600">
                 Les mer om bachelorprosjektet her: {''}
@@ -36,6 +34,5 @@ export default function ForBusinesses() {
             </p>
             
         </section>
-
     )
 }
