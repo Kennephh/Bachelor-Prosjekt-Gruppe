@@ -21,6 +21,10 @@ function App() {
 
       <main className="mx-auto flex flex-col max-w-5xl gap-6 px-4 pb-12">
 
+        {/* TODO: Legg til kort info om hva nettsiden er for noe
+          * Hva er formålet med nettsiden?
+        */}
+
         <BachelorGroup />
 
         <section className="rounded-3xl border border-stone-200 bg-white p-6 sm:p-10">
