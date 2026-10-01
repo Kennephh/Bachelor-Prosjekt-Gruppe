@@ -1,15 +1,20 @@
+import { GraduationCap } from "lucide-react";
+
 export default function BachelorGroup () {
     return (
-        <section className="rounded-3xl bg-stone-900 p-6 text-white sm:p-10">
-            <h1 className="mb-4 text-5xl font-bold">Møt gruppa!</h1>
-            <div className="flex max-w-2xl flex-col gap-3 text-lg text-stone-300">
+        <section className="rounded-3xl bg-white p-6 text-stone-900 sm:p-10">
+            <h1 className="mb-4 flex items-center gap-3 text-5xl font-bold">
+                <GraduationCap className="size-12 shrink-0 text-stone-900" />
+                BACHELORPROSJEKT 2027
+            </h1>
+            <div className="flex max-w-2xl flex-col gap-3 text-lg text-stone-900">
                 <p>
-                Vi er fire studenter som tar en bachelor og er på sisteåret i frontend- & mobilutvikling
-                ved Høyskolen Kristiania. I den forbindelse er vi på utkikk etter en bedrift som vi kan hjelpe!
+                Vi er fire studenter som går sisteåret på Informasjonsteknologi: Frontend- & Mobilutvikling
+                ved Høyskolen Kristiania. I den forbindelse er vi på utkikk etter en bedrift som vi kan samarbeide med hvor vi kan bruke kompetansen vår til å utvikle en løsning som skaper verdi for dere!
             </p>
             <p>
-                Vi har erfaringer og kunnskap om å bygge løsninger fra bunn av, forbedre eller
-                endre eksisterende løsninger. Dette kan være fullstack webløsninger eller apper til både iOS eller Android.
+                Vi har erfaringer og kunnskap om å bygge løsninger fra bunnen av, forbedre eller
+                endre eksisterende løsninger. Dette kan være alt fra fullstack webløsninger til apper på både iOS eller Android.
             </p>
             </div>
         </section>
