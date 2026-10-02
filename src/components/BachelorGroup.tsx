@@ -2,9 +2,9 @@ import { GraduationCap } from "lucide-react";
 
 export default function BachelorGroup () {
     return (
-        <section className="rounded-3xl bg-white p-6 text-stone-900 sm:p-10">
-            <h1 className="mb-4 flex items-center gap-3 text-5xl font-bold">
-                <GraduationCap className="size-12 shrink-0 text-stone-900" />
+        <section className="rounded-3xl bg-white p-6 text-teal-800 sm:p-10">
+            <h1 className="mb-4 flex items-center gap-3 text-3xl font-bold sm:text-4xl md:text-5xl">
+                <GraduationCap className="size-12 shrink-0 text-stone-900 sm:size-12" />
                 BACHELORPROSJEKT 2027
             </h1>
             <div className="flex max-w-2xl flex-col gap-3 text-lg text-stone-900">

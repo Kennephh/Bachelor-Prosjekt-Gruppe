@@ -34,7 +34,7 @@ export default function MemberModal({ member, ref }: MemberModalProp) {
             {member.skills.map((skill) => (
               <li
                 key={skill}
-                className="rounded-full bg-sky-800 px-3 py-1 text-sm text-white"
+                className="rounded-full bg-teal-800 px-3 py-1 text-sm text-white"
               >
                 {skill}
               </li>
