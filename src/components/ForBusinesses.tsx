@@ -1,4 +1,4 @@
-import { GraduationCap, Building2, Compass, KeyRound, FilePenLine, CreditCard } from "lucide-react";
+import { GraduationCap, Building2, Compass, KeyRound, FilePenLine, CreditCard, ShieldLock, Handshake } from "lucide-react";
 
 const keyPoints = [
   {
@@ -30,6 +30,16 @@ const keyPoints = [
     title: "Ansvar og betaling",
     icon: CreditCard,
     text: "Vi mottar ikke betaling, og har ikke økonomisk, juridisk eller produktansvar.",
+  },
+  {
+    title: "Prosjektmål",
+    icon: Handshake,
+    text: "Vi utformer målene for prosjektet sammen med dere."
+  },
+  {
+    title: "Unngå meldeplikt",
+    icon: ShieldLock,
+    text: "Prosjekter som involverer personopplysninger er meldepliktige til Sikt, men det anbefales å unngå innsamling av slike data for å unngå meldeplikten."
   },
 ];
 
