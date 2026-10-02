@@ -46,7 +46,7 @@ export const semesters: Semester[] = [
   {
     number: 5,
     courses: [
-      { name: "iOS programmering", description: "Swift - native apper for iPhone" },
+      { name: "iOS programmering", description: "Swift - native apper for Apple" },
       { name: "Kryssplattform", description: "Mobil apputvikling på tvers av plattformer" },
       { name: "Smidig prosjekt", description: "Scrum og samarbeid i utviklingsteam" },
     ],
