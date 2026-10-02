@@ -46,18 +46,18 @@ const keyPoints = [
 export default function ForBusinesses() {
   return (
     <section
-      id="bedrifter"
-      className="rounded-3xl border bg-stone-700 p-6 sm:p-10"
+      id="business"
+      className="rounded-3xl border bg-white p-6 sm:p-10"
     >
-      <h2 className="mb-3 text-3xl font-bold text-stone-100">For bedrifter</h2>
-      <p className="mb-6 text-stone-100">
+      <h2 className="mb-3 text-3xl font-bold text-teal-800">For bedrifter</h2>
+      <p className="mb-6 text-stone-900">
         Som avslutning på studiet løser vi en reell utfordring som dere har,
         eller et digitalt verktøy dere savner.
       </p>
 
       <ul className="grid gap-4 md:grid-cols-2">
         {keyPoints.map(({ title, icon: Icon, text }) => (
-          <li key={title} className="rounded-2xl bg-stone-100 p-5">
+          <li key={title} className="rounded-2xl bg-stone-200 p-5 border-teal-700">
             <h3 className="mb-1 flex items-center gap-3 text-xl text-teal-700">
               <Icon className="size-6 shrink-0" />
               {title}
@@ -67,12 +67,12 @@ export default function ForBusinesses() {
         ))}
       </ul>
 
-      <p className="ml-2 mt-5 text-stone-100">For mer informasjon om bachelorprosjektet:</p>
+      <p className="ml-2 mt-5 text-stone-900">For mer informasjon om bachelorprosjektet:</p>
       <a
         href="https://www.kristiania.no/bachelorprosjekt"
         target="_blank"
         rel="noopener noreferrer"
-        className="ml-2 mt-2 inline-block rounded-full bg-stone-900 px-5 py-2 font-semibold text-white transition hover:bg-teal-800 hover:shadow-lg"
+        className="ml-2 mt-2 inline-block rounded-full bg-stone-900 px-5 py-2 font-semibold text-white transition hover:bg-teal-700 hover:shadow-lg"
       >
         Kristiania bachelorprosjekt
       </a>

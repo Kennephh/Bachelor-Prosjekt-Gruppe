@@ -4,12 +4,12 @@ export default function BachelorGroup () {
     return (
         <section className="rounded-3xl bg-white p-6 text-teal-800 sm:p-10">
             <h1 className="mb-4 flex items-center gap-3 text-3xl font-bold sm:text-4xl md:text-5xl">
-                <GraduationCap className="size-12 shrink-0 text-stone-900 sm:size-12" />
+                <GraduationCap className="size-12 shrink-0 text-teal-800 sm:size-12" />
                 BACHELORPROSJEKT 2027
             </h1>
             <div className="flex max-w-2xl flex-col gap-3 text-lg text-stone-900">
                 <p>
-                Vi er fire studenter som går sisteåret på Informasjonsteknologi: Frontend- & Mobilutvikling
+                Vi er fire studenter som går sisteåret på Informasjonsteknologi: Frontend- og Mobilutvikling
                 ved Høyskolen Kristiania. I den forbindelse er vi på utkikk etter en bedrift som vi kan samarbeide med hvor vi kan bruke kompetansen vår til å utvikle en løsning som skaper verdi for dere!
             </p>
             <p>
