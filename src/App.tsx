@@ -4,6 +4,7 @@ import { members, type Member } from "./data/members";
 import ForBusinesses from "./components/ForBusinesses";
 import BachelorGroup from "./components/BachelorGroup";
 import MemberModal from "./components/MemberModal";
+import Navbar from "./components/NavBar";
 
 function App() {
   const [selected, setSelected] = useState<Member | null>(null);
@@ -15,7 +16,8 @@ function App() {
   }
 
   return (
-    <div className="min-h-svh bg-emerald-900 text-stone-800">
+    <div className="min-h-svh bg-stone-800 text-stone-800">
+      <Navbar/>
       <main className="mx-auto flex flex-col max-w-5xl gap-6 px-4 pb-12 sm:pt-10">
         {/* TODO: Legg til kort info om hva nettsiden er for noe
          * Hva er formålet med nettsiden?
@@ -23,7 +25,7 @@ function App() {
 
         <BachelorGroup />
 
-        <section className="rounded-3xl border border-stone-200 bg-white p-6 sm:p-10">
+        <section id="team" className="rounded-3xl border border-stone-200 bg-white p-6 sm:p-10">
           <h2 className="mb-6 text-3xl font-bold text-stone-900">Møt teamet</h2>
           <p className="mb-6 text-lg text-stone-900">
             Klikk på kortene for å lese mer om oss
@@ -38,7 +40,7 @@ function App() {
         </section>
 
         <ForBusinesses />
-        <section className="rounded-3xl bg-white p-6 sm:p-10">
+        <section id="kontakt" className="rounded-3xl bg-white p-6 sm:p-10">
           <h2 className="mb-3 text-3xl font-bold text-stone-900">
             Ta kontakt
           </h2>
@@ -52,7 +54,7 @@ function App() {
               Send oss en e-post på {""}
               <a
                 href="mailto:kehe015@student.kristiania.no"
-                className="underline"
+                className="underline font-semibold"
               >
                 kehe015@student.kristiania.no
               </a>
@@ -61,7 +63,7 @@ function App() {
         </section>
       </main>
 
-      <footer className="border-t border-stone-200 py-6 text-center text-sm text-white">
+      <footer className="border-t border-white/50 py-6 text-center text-sm text-white">
         © 2026 Laget med React - Høyskolen Kristiania
       </footer>
 
