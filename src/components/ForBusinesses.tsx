@@ -1,26 +1,34 @@
+import { GraduationCap, Building2, Compass, KeyRound, FilePenLine, CreditCard } from "lucide-react";
+
 const keyPoints = [
   {
     title: "Omfang",
+    icon: GraduationCap,
     text: "Januar - Mai 2027 \n3-4 dager i uka. \nProsjektet tilsvarer 22,5 studiepoeng.",
   },
   {
     title: "Arbeidsplass",
+    icon: Building2,
     text: "I utgangspunktet forventer Kristiania at samarbeidspartneren stiller med arbeidsplass 3-4 dager i uken, samt nødvendig maskin- og programvare.",
   },
   {
     title: "Veiledning",
+    icon: Compass,
     text: "Dere stiller med en ekstern veileder som følger, bistår og gir råd. Kristiania stiller med intern veileder som følger gruppen og bistår med metoder og teori. ",
   },
   {
     title: "Eierskap",
+    icon: KeyRound,
     text: "Dere eier sluttproduktet. Vi eier bachelorrapporten.",
   },
   {
     title: "Kontrakt",
+    icon: FilePenLine,
     text: "Kristiania sender ut en digital kontrakt som både dere og vi signerer.",
   },
   {
     title: "Ansvar og betaling",
+    icon: CreditCard,
     text: "Vi mottar ikke betaling, og har ikke økonomisk, juridisk eller produktansvar.",
   },
 ];
@@ -38,12 +46,13 @@ export default function ForBusinesses() {
       </p>
 
       <ul className="grid gap-4 md:grid-cols-2">
-        {keyPoints.map((point) => (
-          <li key={point.title} className="rounded-2xl bg-stone-100 p-5">
-            <h3 className="mb-1 text-xl font-bold. text-stone-900">
-              {point.title}
+        {keyPoints.map(({ title, icon: Icon, text }) => (
+          <li key={title} className="rounded-2xl bg-stone-100 p-5">
+            <h3 className="mb-1 flex items-center gap-3 text-xl text-teal-700">
+              <Icon className="size-6 shrink-0" />
+              {title}
             </h3>
-            <p className="whitespace-pre-line text-stone-900">{point.text}</p>
+            <p className="whitespace-pre-line text-stone-900">{text}</p>
           </li>
         ))}
       </ul>
@@ -53,7 +62,7 @@ export default function ForBusinesses() {
         href="https://www.kristiania.no/bachelorprosjekt"
         target="_blank"
         rel="noopener noreferrer"
-        className="ml-2 mt-2 inline-block rounded-full bg-stone-900 px-5 py-2 font-semibold text-white transition hover:bg-sky-800 hover:shadow-lg"
+        className="ml-2 mt-2 inline-block rounded-full bg-stone-900 px-5 py-2 font-semibold text-white transition hover:bg-teal-800 hover:shadow-lg"
       >
         Kristiania bachelorprosjekt
       </a>

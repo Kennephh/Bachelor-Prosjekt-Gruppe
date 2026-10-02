@@ -5,6 +5,7 @@ import ForBusinesses from "./components/ForBusinesses";
 import BachelorGroup from "./components/BachelorGroup";
 import MemberModal from "./components/MemberModal";
 import Navbar from "./components/NavBar";
+import StudyOverview from "./components/StudyOverview";
 
 function App() {
   const [selected, setSelected] = useState<Member | null>(null);
@@ -40,6 +41,8 @@ function App() {
         </section>
 
         <ForBusinesses />
+        <StudyOverview/>
+        
         <section id="kontakt" className="rounded-3xl bg-white p-6 sm:p-10">
           <h2 className="mb-3 text-3xl font-bold text-stone-900">
             Ta kontakt
