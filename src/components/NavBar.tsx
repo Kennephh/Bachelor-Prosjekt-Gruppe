@@ -18,6 +18,15 @@ export default function Navbar() {
           </li>
 
           <li>
+            <a 
+            href="#business"
+            className="rounded-full px-3 py-2 text-sm font-semibold transition-all duration-200 hover:bg-teal-700 sm:px-4"
+            >
+              BEDRIFTER
+            </a>
+          </li>
+
+          <li>
             <a
               href="#studyoverview"
               className="rounded-full px-3 py-2 text-sm font-semibold transition-all duration-200 hover:bg-teal-700 sm:px-4"

@@ -20,7 +20,7 @@ export default function MemberModal({ member, ref }: MemberModalProp) {
           <img
             src={member.image}
             alt=""
-            className="mb-5 aspect-4/3 h-100 rounded-2xl object-cover object-top"
+            className="mb-5 aspect-4/3 w-full rounded-2xl object-cover object-top"
           />
 
           <h2 className="mb-2 text-3xl font-bold text-stone-900">

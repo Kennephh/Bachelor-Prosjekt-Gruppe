@@ -3,10 +3,10 @@ import { semesters } from "../data/courses";
 export default function StudyOverview() {
   return (
     <section id="studyoverview" className="rounded-3xl bg-white p-6 sm:p-10">
-      <h2 className="text-3xl font-bold text-stone-900 md:text-5xl">
+      <h2 className="mb-3 text-3xl font-bold text-teal-800">
         Fra studiet
       </h2>
-      <p className="mt-4 text-lg text-stone-900">
+      <p className="text-lg text-stone-900">
         Emner vi har hatt på Bachelor i informasjonsteknologi, Frontend- og
         mobilutvikling ved Høyskolen Kristiania
       </p>
