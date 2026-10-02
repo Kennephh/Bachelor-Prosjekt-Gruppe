@@ -20,9 +20,6 @@ function App() {
     <div className="min-h-svh bg-stone-800 text-stone-800">
       <Navbar/>
       <main className="mx-auto flex flex-col max-w-5xl gap-6 px-4 pb-12 sm:pt-10">
-        {/* TODO: Legg til kort info om hva nettsiden er for noe
-         * Hva er formålet med nettsiden?
-         */}
 
         <BachelorGroup />
 

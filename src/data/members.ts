@@ -39,7 +39,7 @@ export const members: Member[] = [
     {
         id: 'kenneth',
         name: "KENNETH FOSSHEIM",
-        bio: "Fra: Drammen, Norge. \nKenneth er en nysgjerrig type som liker å sette seg inn i nye problemstillinger. Han motiveres av samarbeid og smarte løsninger. ",
+        bio: "Fra: Drammen, Norge. \nKenneth er en nysgjerrig og løsningsorientert person som liker å forstå hvordan ting fungerer og sette seg inn i nye problemstillinger. Han motiveres av godt samarbeid, smarte løsninger og muligheten til å skape resultater sammen med andre. Han er dedikert og grundig, og gir seg ikke før jobben er gjort ordentlig. Med et godt øye for detaljer er han også opptatt av kvalitet, struktur og lesbar kode. Mange år i arbeidslivet har gitt ham solid erfaring med samarbeid og gjort ham til en trygg og pålitelig lagspiller. \n\nPå fritiden finner du ofte Kenneth foran en pc-skjerm med enten kode eller oppsett av hjemmeserver. Ellers tinkerer han med gamle laptoper eller Raspberry Pi.",
         image: "/images/kenneth.jpeg",
         skills: ["Java", "React", "TypeScript", "Swift", "React Native", "JavaScript", ".NET/C#"],
         linkedin: "https://www.linkedin.com/in/kenneth-fossheim-887952165/",
