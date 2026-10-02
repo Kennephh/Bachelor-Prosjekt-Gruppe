@@ -9,6 +9,6 @@
 
 ---
 
-Dette er bare et enkelt react prosjekt som skal vise frem gruppemedlemmene til potensielle arbeidstakere!
+Dette er bare et enkelt react prosjekt som skal vise frem gruppemedlemmene til potensielle arbeidsgivere!
 
 (More to come!)
