@@ -22,7 +22,7 @@ export const semesters: Semester[] = [
     number: 2,
     courses: [
       { name: "Objektorientert programmering", description: "Java - arv, grensesnitt og polymorfi" },
-      { name: "Informasjonssikkerhet", description: "Sikring av systemer og nettverk, trusselbilde, personvern og opphavsrett" },
+      { name: "Informasjonssikkerhet", description: "Sikring av systemer og nettverk, trusselbildet, personvern og opphavsrett" },
       { name: "Etikk, samfunnsansvar og bærekraft", description: "Analyse av etiske dilemmaer og virksomheters samfunns- og miljøpåvirkning ved bruk av relevante teorier" },
     ],
   },
