@@ -13,14 +13,14 @@ export default function MemberModal({ member, ref }: MemberModalProp) {
       onClick={(e) => {
         if (e.target === e.currentTarget) e.currentTarget.close();
       }}
-      className="m-auto w-[calc(100%-2rem)] max-w-md rounded-3xl backdrop:bg-black/50"
+      className="m-auto w-[calc(100%-2rem)] max-w-lg rounded-3xl backdrop:bg-black/50"
     >
       {member && (
-        <div className="p-6">
+        <div className="p-5">
           <img
             src={member.image}
-            alt=""
-            className="mb-5 aspect-4/3 w-full rounded-2xl object-cover object-top"
+            alt="Photo"
+            className="mb-5 h-72 w-full rounded-2xl object-cover object-[50%_15%]"
           />
 
           <h2 className="mb-2 text-3xl font-bold text-stone-900">

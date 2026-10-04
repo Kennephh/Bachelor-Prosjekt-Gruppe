@@ -12,7 +12,7 @@ export const members: Member[] = [
     {
         id: 'braden',
         name: "BRADEN MCKENZIE",
-        bio: "Fra: North Carolina, USA. \nBraden er drevet av nysgjerrighet og et ønske om å forstå hvordan digitale løsninger er bygget. Han kombinerer teknisk interesse for web og data med kreativ bakgrunn fra medier og kommunikasjon, og har et blikk for både funksjon og opplevelse. \nVed siden av studiene utvikler han en egen nettside, og han setter seg raskt inn i nye verktøy og teknologier. Han ønsker å bidra der han kan bygge gode brukeropplevelser og løsninger. \n\nPå fritiden trives han med styrketrening, Photoshop, Premiere Pro og er en stor filmentusiast og tech-nerd.",
+        bio: "Fra: North Carolina, USA. \nBraden er drevet av nysgjerrighet og et ønske om å forstå hvordan digitale løsninger er bygget. Han kombinerer teknisk interesse for web og data med kreativ bakgrunn fra medier og kommunikasjon, og har et blikk for både funksjon og opplevelse. Ved siden av studiene utvikler han en egen nettside, og han setter seg raskt inn i nye verktøy og teknologier. Han ønsker å bidra der han kan bygge gode brukeropplevelser og løsninger. \n\nPå fritiden trives han med styrketrening, Photoshop, Premiere Pro og er en stor filmentusiast og tech-nerd.",
         image: "/images/braden.jpg",
         skills: ["React", "JavaScript", "TypeScript", "Tailwind", ".NET/C#", "Swift", "HTML", "CSS", "Python"],
         linkedin: "https://www.linkedin.com/in/erikbradenmckenzie/",
@@ -30,8 +30,8 @@ export const members: Member[] = [
     {
         id: 'frida',
         name: "FRIDA OLSTAD",
-        bio: "Fra: Gjerdrum, Norge. \nFrida er opptatt av at teknologi skal hjelpe mennesker og ikke være et hinder. Hun vil at brukeren alltid skal sitte igjen med en god opplevelse. Samtidig synes hun det er spennende at det finnes så mange ulike måter å løse det samme problemet på og hun liker å forstå hvordan løsninger fungerer og henger sammen. Ved siden av studiene har hun utviklet en timeregistreringsapp i Kotlin for en konsulent, som er i bruk i dag. Gjennom varierte jobber og verv har hun opparbeidet seg erfaring med å ta ansvar og samarbeide med mennesker i alle aldre. \n\nPå fritiden liker hun å reise og gå turer, og hun har en stor interesse for fotball, både som spiller og supporter.",
-        image: "/images/frida.jpg",
+        bio: "Fra: Gjerdrum, Norge. \nFrida er opptatt av at teknologi skal hjelpe mennesker og ikke være et hinder. Hun vil at brukeren alltid skal sitte igjen med en god opplevelse. Samtidig synes hun det er spennende at det finnes så mange ulike måter å løse det samme problemet på og hun liker å forstå hvordan løsninger fungerer og henger sammen. Ved siden av studiene har hun utviklet en timeregistreringsapp i Kotlin for en konsulent, som er i bruk i dag. Gjennom varierte jobber og verv har hun fått erfaring med å ta ansvar og samarbeide med mennesker i alle aldre. \n\nPå fritiden liker hun å reise og gå turer, og hun har en stor interesse for fotball, både som spiller og supporter.",
+        image: "/images/Frida.png",
         skills: ["Kotlin", "Swift", "React", "TypeScript", "JavaScript", ".NET/C#", "Java", "Python", "HTML", "CSS"],
         linkedin: "https://www.linkedin.com/in/frida-olstad-125429383?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
         github: "https://github.com/fridaolstad"

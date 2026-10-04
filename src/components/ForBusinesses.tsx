@@ -19,7 +19,7 @@ const keyPoints = [
   {
     title: "Eierskap",
     icon: KeyRound,
-    text: "Dere eier sluttproduktet. Vi eier bachelorrapporten.",
+    text: "Dere eier sluttproduktet og vi eier bachelorrapporten.",
   },
   {
     title: "Kontrakt",
