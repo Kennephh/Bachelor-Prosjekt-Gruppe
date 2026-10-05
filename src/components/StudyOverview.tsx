@@ -11,7 +11,7 @@ export default function StudyOverview() {
         mobilutvikling ved Høyskolen Kristiania
       </p>
 
-      <div className="mt-10 grid gap-x-12 gap-y-14 md:grid-cols-2">
+      <div className="mt-10 text-lg grid gap-x-12 gap-y-14 md:grid-cols-2">
         {semesters.map((semester) => (
           <div
             key={semester.number}
