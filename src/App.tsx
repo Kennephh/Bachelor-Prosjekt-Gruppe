@@ -44,7 +44,7 @@ function App() {
           <h2 className="mb-3 text-3xl font-bold text-teal-800">
             Ta kontakt
           </h2>
-          <div className="space-y-4 text-stone-900">
+          <div className="space-y-4 text-stone-900 text-lg">
             <p>
               Vi tar gjerne en uforpliktende prat for å fortelle mer om hva vi
               kan gjøre for dere!

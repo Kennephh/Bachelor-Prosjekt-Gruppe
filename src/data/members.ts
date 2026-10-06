@@ -21,7 +21,7 @@ export const members: Member[] = [
     {
         id: 'michelle',
         name: "MICHELLE NGUYEN",
-        bio: "Fra: Lillehammer, Norge. \nMichelle brenner for å lage brukervennlige løsninger som både fungerer godt og ser bra ut. Hun er kreativ, ekstremt nøye og gir seg ikke (!) før detaljene sitter. Hun liker å forstå hele løsningen, fra det brukeren ser til det som skjer bak. Ved siden av studiene er hun veileder i emnet Kreativt webprosjekt, hvor hun hjelper førsteårsstudenter med HTML og CSS. Hun har mange års erfaring med veiledning og kundekontakt, noe som har gjort henne til en trygg og omsorgsfull teamspiller med et sterkt fokus på brukerens behov. \n\nPå fritiden er hun glad i natur, yoga og interiør, og er et ordensmenneske som elsker å organisere ting.",
+        bio: "Fra: Lillehammer, Norge. \nMichelle brenner for å lage brukervennlige løsninger som både fungerer godt og ser bra ut. Hun er kreativ, ekstremt nøye og gir seg ikke (!) før detaljene sitter. Hun liker å forstå hele løsningen, fra det brukeren ser til det som skjer bak. Ved siden av studiene er hun veileder i emnet Kreativt webprosjekt, hvor hun hjelper og veileder førsteårsstudenter. Hun har mange års erfaring med veiledning og kundekontakt, noe som har gjort henne til en trygg og omsorgsfull teamspiller med et sterkt fokus på brukerens behov. \n\nPå fritiden er hun glad i natur, yoga og interiør, og er et ordensmenneske som elsker å organisere ting.",
         image: "/images/michelle.jpg",
         skills: ["React", "TypeScript", "JavaScript", ".NET/C#", "Tailwind", "Swift", "Python", "C (Linux)", "HTML", "CSS", "React Native", "Figma"],
         linkedin: "https://www.linkedin.com/in/michellengm?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
@@ -32,7 +32,7 @@ export const members: Member[] = [
         name: "FRIDA OLSTAD",
         bio: "Fra: Gjerdrum, Norge. \nFrida er opptatt av at teknologi skal hjelpe mennesker og ikke være et hinder. Hun vil at brukeren alltid skal sitte igjen med en god opplevelse. Samtidig synes hun det er spennende at det finnes så mange ulike måter å løse det samme problemet på og hun liker å forstå hvordan løsninger fungerer og henger sammen. Ved siden av studiene har hun utviklet en timeregistreringsapp i Kotlin for en konsulent, som er i bruk i dag. Gjennom varierte jobber og verv har hun fått erfaring med å ta ansvar og samarbeide med mennesker i alle aldre. \n\nPå fritiden liker hun å reise og gå turer, og hun har en stor interesse for fotball, både som spiller og supporter.",
         image: "/images/Frida.png",
-        skills: ["Kotlin", "Swift", "React", "TypeScript", "JavaScript", ".NET/C#", "Java", "Python", "HTML", "CSS"],
+        skills: ["Kotlin", "Swift", "React", "TypeScript", "JavaScript", ".NET/C#", "Java", "Python", "HTML", "CSS", "React Native", "Tailwind"],
         linkedin: "https://www.linkedin.com/in/frida-olstad-125429383?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
         github: "https://github.com/fridaolstad"
     },

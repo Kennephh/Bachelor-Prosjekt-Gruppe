@@ -26,7 +26,7 @@ export default function MemberModal({ member, ref }: MemberModalProp) {
           <h2 className="mb-2 text-3xl font-bold text-stone-900">
             {member.name}
           </h2>
-          <p className="whitespace-pre-line mb-4 text-stone-600">
+          <p className="whitespace-pre-line mb-4 text-lg text-stone-900">
             {member.bio}
           </p>
 
@@ -44,7 +44,7 @@ export default function MemberModal({ member, ref }: MemberModalProp) {
           {member.linkedin && (
             <a
               href={member.linkedin}
-              className="mr-4 font-bold text-stone-900 hover:underline"
+              className="mr-4 font-bold text-xl text-stone-900 hover:underline"
             >
               LinkedIn
             </a>
@@ -52,13 +52,13 @@ export default function MemberModal({ member, ref }: MemberModalProp) {
           {member.github && (
             <a
               href={member.github}
-              className="mr-4 font-bold text-stone-900 hover:underline"
+              className="mr-4 font-bold text-xl text-stone-900 hover:underline"
             >
               GitHub
             </a>
           )}
 
-          <form method="dialog" className="mt-6">
+          <form method="dialog" className="mt-6 text-sm">
             <button className="rounded-full bg-stone-900 px-5 py-2 font-semibold text-white cursor-pointer">
               Lukk
             </button>
